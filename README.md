@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hey I'm Sam!
 
-<!--
-**samiksha-kut/samiksha-kut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Being someone who loves learning how things work, exploring new ideas and finding meaning in the little things; now I'm curious to know more about new concepts, projects and some mind-blowing strategies.<br> I'm a college student, currently navigating my journey through Artificial Intelligence, while understanding Machine Learning, Data Analytics, Python and doing projects- one at a time.
 
-Here are some ideas to get you started:
+# A little about me
+<*><*>  I'm curious for experimenting with new ideas and building practical projects.<br>
+I'm up to strengthen my programming fundamentals, learning constantly, improving further and challenging myself. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Technologies and Tools
+~ Languages: Python, SQL <br>
+~ Libraries: NumPy, Pandas, Matplotlib, Scikit-Learn <br>
+~ Areas of interest: AI, ML, Data Analytics <br>
+~ Tools: Git, GitHub, Google Colab, Jupyter Notebook <br>
+
+# Projects
+Just got the project journey started.. but have already built some small python projects, ML experiments and Data Analysis projects.
+
+# Outside Terminal
+You'll probably find me reading, sketching&vibing or learning something completely unrelated to tech.
+
+# STILL LEARNING. STILL EXPLORING. ALWAYS EVOLVING!🌷
