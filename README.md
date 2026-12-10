@@ -15,7 +15,7 @@ I'm up to strengthen my programming fundamentals, learning constantly, improving
 # Projects
 Just got the project journey started.. but have already built some small python projects, ML experiments and Data Analysis projects.
 
-# Outside Terminal
+# Outside The Terminal
 You'll probably find me reading, sketching&vibing or learning something completely unrelated to tech.
 
 # STILL LEARNING. STILL EXPLORING. ALWAYS EVOLVING!🌷
